@@ -51,13 +51,17 @@
         <div class="main-links">
           <a href="#" class="hoverlink" rel="Вход/Регистрация">
             <img src="assets/img/registration.svg" alt="Вход/Регистрация">
-            Вход/Регистрация
+            <span>Вход/Регистрация</span>
           </a>
           <span>|</span>
-          <a href="#" class="hoverlink" rel="Корзина">
-            <img src="assets/img/basket.svg" alt="Корзина">
-            Корзина
-          </a>
+          <div class="cart-wrapper">
+            <a href="#" class="hoverlink" rel="Корзина">
+              <img class="basket-black" src="assets/img/basket.svg" alt="Корзина">
+               <span>Корзина</span>     
+              <span class="cart-count">0</span>
+            </a>
+            <button type="button" class="clear-cart"><img src="/assets/img/clear-basket.svg" alt="clear"></button>
+          </div>
         </div>
       </div>
       <nav class="navigation">
@@ -83,7 +87,7 @@
             <a href="#">ПЕРЕЙТИ В КАТАЛОГ</a>
           </div>
         </div>
-        <img src="assets/img/slider-photo.svg" alt="Слайд 1">
+        <img class="slider-photo" src="assets/img/slider-photo.svg" alt="Слайд 1">
       </div>
       <div class="slide">
         <div class="slide-text">
@@ -94,7 +98,7 @@
             <a href="#">ПЕРЕЙТИ В КАТАЛОГ</a>
           </div>
         </div>
-        <img src="assets/img/slider-photo.svg" alt="Слайд 2">
+        <img class="slider-photo" src="assets/img/slider-photo.svg" alt="Слайд 2">
       </div>
       <div class="slide">
         <div class="slide-text">
@@ -105,7 +109,7 @@
             <a href="#">ПЕРЕЙТИ В КАТАЛОГ</a>
           </div>
         </div>
-        <img src="assets/img/slider-photo.svg" alt="Слайд 3">
+        <img class="slider-photo" src="assets/img/slider-photo.svg" alt="Слайд 3">
       </div>
     </div>
     <div class="banner">
@@ -123,7 +127,7 @@
     <h1>Популярные товары</h1>
 
     <div class="products">
-      <div class="card">
+      <div class="card" data-id="product-1">
         <div class="product-img">
           <img src="assets/img/first-glasses.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -142,7 +146,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-id="product-2">
         <div class="product-img">
           <img src="assets/img/prod-hydralux.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -161,7 +165,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-id="product-3">
         <div class="product-img">
           <img src="assets/img/second-glasses.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -179,7 +183,7 @@
         </div>
       </div>
       
-      <div class="card">
+      <div class="card" data-id="product-4">
         <div class="product-img">
           <img src="assets/img/first-glasses.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -198,7 +202,7 @@
         </div>
       </div>
 
-       <div class="card">
+       <div class="card" data-id="product-5">
         <div class="product-img">
           <img src="assets/img/first-glasses.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -217,7 +221,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-id="product-6">
         <div class="product-img">
           <img src="assets/img/prod-hydralux.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -236,7 +240,7 @@
         </div>
       </div>
 
-      <div class="card">
+      <div class="card" data-id="product-7">
         <div class="product-img">
           <img src="assets/img/second-glasses.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -254,7 +258,7 @@
         </div>
       </div>
       
-      <div class="card">
+      <div class="card" data-id="product-8">
         <div class="product-img">
           <img src="assets/img/first-glasses.svg" alt="DAVIDOFF Urban Coolness Sunglasses">
         </div>
@@ -292,21 +296,23 @@
               </a>
             </div>
           </div>
-          <div class="offer">
-            <img src="assets/img/action_2.svg" alt="offer-img">
-            <div class="offer-text">
-              <span>
-                Акция при покупке детских очков
-              </span>
-              <p>
-                Оправа для очков со скидкой  50%
-              </p>
-              <a href="#">
-                ПОДРОБНЕЕ
-              </a>
+            <div class="offer-second">
+              <div class="offer">
+                <img class="photobg" src="assets/img/action_2.svg" alt="offer-img">
+                <div class="offer-text">
+                  <span>
+                    Акция при покупке детских очков
+                  </span>
+                  <p>
+                    Оправа для очков со скидкой  50%
+                  </p>
+                  <a href="#">
+                    ПОДРОБНЕЕ
+                  </a>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
+        </div>  
       </div>
       <div class="about">
           <div class="about-text">
@@ -334,5 +340,95 @@
           </div>
           <img src="assets/img/photo_about.svg" alt="Слайд 1">
         </div>
+
+        <footer>
+          <div class="footer-main">
+            <div class="left-footer">
+              <img src="/assets/img/logo.svg" alt="footer-logo">
+              <p>
+                ООО «Оптик-Центр» <br>
+                ОГРН   1032901007853
+              </p>
+               <p>
+                164500, г. Северодвинск, <br>
+                ул. Ломоносова, д. 73
+              </p>
+              <p>
+                Информация на сайте не <br>
+                является публичной офертой<br> 
+                и носит справочный <br>
+                характер. 
+              </p> 
+            </div>
+            <div class="right-footer">
+              <div class="nav-footer">
+                <nav>
+                  <ul>
+                    <li><a href="#">КАТАЛОГ</a></li>
+                    <li><a href="#">ОМС</a></li>
+                    <li><a href="#">О КОМПАНИИ</a></li>
+                    <li><a href="#">АКЦИИ</a></li>
+                    <li><a href="#">РОЗНИЧНАЯ СЕТЬ</a></li>
+                    <li><a href="#">ПАРТНЕРЫ</a></li>
+                    <li><a href="#">ПОДБОР ОЧКОВ</a></li>
+                  </ul>
+                </nav>
+              </div>
+              <div class="info">
+                <div class="stores">
+                  <span>МАГАЗИНЫ</span>
+                  <p>
+                    164500, г. Северодвинск, ул. <br>
+                     Советская, д. 50/12
+                  </p>
+                  <p>
+                    163000, г. Архагельск, ул. <br>
+                    набережная Северной Двины, д. 93
+                  </p>
+                </div>
+                <div class="contacts">
+                  <span>КОНТАКТНАЯ ИНФОРМАЦИЯ</span>
+                  <p>(8184) 52-96-33</p>
+                  <a href="#">office@moda-optic.ru</a>
+                  <p>Мы в соц.сетях: 
+                  <img src="/assets/img/icon_instagram.svg" alt="Instagram"> 
+                  <img src="/assets/img/icon_twitter.svg" alt="Twitter">
+                  <img src="/assets/img/icon_vk.svg" alt="VK">
+                </p>
+                </div>
+                <div class="sub">
+                  <span>
+                    Подпишитесь на наши новости и акции, <br>
+                    чтобы быть в курсе  
+                  </span>
+                  <div class="search-container-footer">
+                    <input type="text" class="search-input-footer" placeholder="Ваш e-mail">
+                  <div class="strelka-footer-bg">
+                   <img src="assets/img/strelka-footer.svg" alt="Отправить" class="strelka-footer">
+                  </div>
+                  </div>
+                  <br>
+                  <a href="#">Договор оферты</a>
+                  <br>
+                  <a href="#">Политика конфиденциальности</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bottom-footer">
+            <div class="bottom-footer-left">
+              <p>Интернет-магазин “Мода-оптик” <a href="#">Пользовательское соглашение</a></p>
+              <p>Имеются противопоказания, необходимо проконсультироваться со специалистом</p>
+            </div>
+            <div class="bottom-footer-right">
+              <p>Принимаем к оплате:
+                <img src="/assets/img/visa.svg" alt="visa">
+                <img src="/assets/img/mastercard.svg" alt="mc">
+                <img src="/assets/img/mastercard2.svg" alt="mc">
+                <img src="/assets/img/mir.svg" alt="">
+              </p>
+            </div>
+          </div>
+        </footer>
   </body>
 </html>
